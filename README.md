@@ -15,7 +15,7 @@ Projeto preparado para Cloudflare Pages.
 - Repositório: `igor-s-arch/achou-comprou`
 - Branch de publicação: `voltaai-rebuild`
 - Build command: vazio (site estático)
-- Build output directory: `/`
+- Build output directory: `.`
 
 O endereço público pretendido é `https://voltaai.pages.dev`. A criação do projeto no painel Cloudflare ainda precisa ser concluída e verificada.
 
