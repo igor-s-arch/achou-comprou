@@ -1,9 +1,9 @@
 {
-  "name":"Achou, Comprou",
-  "short_name":"Achou, Comprou",
+  "name":"Volta Aí — Fidelização inteligente",
+  "short_name":"Volta Aí",
   "start_url":"./",
   "display":"standalone",
-  "background_color":"#050505",
-  "theme_color":"#050505",
-  "icons":[{"src":"assets/logo-achou-comprou.png","sizes":"any","type":"image/png","purpose":"any"}]
+  "background_color":"#101114",
+  "theme_color":"#101114",
+  "icons":[{"src":"./assets/voltaai-mark.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
 }
