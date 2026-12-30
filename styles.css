@@ -267,3 +267,9 @@ body{background-image:none!important}
 .customer-entry-success strong{font-size:14px}.customer-entry-success p{font-size:11px;margin:5px 0 0}
 @media(max-width:600px){.customer-entry{padding:14px 12px 24px;align-items:start}.customer-entry-shell{padding:22px 18px;border-radius:23px;margin:auto 0}.customer-entry-brand{padding-bottom:18px}.customer-entry-brand img{width:42px;height:42px}.customer-entry-brand strong{font-size:21px}.customer-entry-intro{padding:28px 2px 21px}.customer-entry-option{padding:15px 13px;gap:11px}.entry-option-icon{width:42px;height:42px;flex-basis:42px}.entry-option-copy strong{font-size:14px}.entry-option-copy small{font-size:10px}.customer-entry-foot{margin-top:20px}.customer-entry-intro.compact{padding:20px 2px}.customer-entry-form input:not([type=checkbox]){min-height:48px}}
 @media(max-width:360px){.customer-entry-shell{padding:19px 14px}.customer-entry-option{gap:9px}.entry-option-copy small{font-size:9px}}
+
+/* Prévia e impressão da plaquinha QR */
+.qr-card{padding:20px;border-radius:18px;text-align:center}
+.qr-card .qr-paper{margin:14px auto;background:#fff;padding:12px;border-radius:14px;width:max-content;max-width:100%}
+.qr-card .qr-paper img,.qr-card .qr-paper canvas{display:block;max-width:100%;height:auto}
+@media(max-width:720px){.qr-card{padding:15px}.qr-card .qr-paper{padding:9px}}
