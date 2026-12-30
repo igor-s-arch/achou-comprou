@@ -152,3 +152,26 @@ body{background-image:radial-gradient(ellipse at 82% -10%,var(--surface-glow),tr
 .wallet-powered small{font-size:7px;font-weight:900;letter-spacing:1.15px;opacity:.72}
 .wallet-powered i{margin-left:auto;font-style:normal;font-size:7px;font-weight:900;letter-spacing:1px;opacity:.58;text-align:right}
 @media(max-width:760px){.wallet-powered{margin-top:13px}.wallet-powered-mark{width:29px;height:29px;min-width:29px}.wallet-powered i{font-size:6px;letter-spacing:.7px}}
+
+
+/* Volta Aí — interface limpa, clara e com cor de marca apenas nos detalhes */
+:root{--bg:#f5f6f8;--panel:#fff;--panel2:#f8f9fb;--line:#e7e9ee;--text:#20232a;--muted:#747b88;--yellow:#d6a900;--yellow2:#e3b500;--sidebar-bg:#fff;--radius:16px;--elev-shadow:0 12px 30px rgba(25,35,55,.08);--elev-soft:0 4px 14px rgba(25,35,55,.045);--surface-glow:transparent}
+html,body,.shell{background:#f5f6f8!important;color:#20232a!important}
+body{background-image:none!important}
+.sidebar{background:#fff!important;border-right:1px solid #e7e9ee!important;box-shadow:4px 0 18px rgba(25,35,55,.035)!important;backdrop-filter:none!important}
+.main{padding-top:28px}
+.eyebrow{color:var(--yellow)!important}
+.nav{gap:3px}.nav button{color:#5f6673!important;border-radius:10px;padding:11px 12px}.nav button:hover{transform:none;background:#f5f6f8!important;border-color:transparent!important}.nav button.active{background:#f5f2e6!important;color:#695400!important;border-color:transparent!important;box-shadow:inset 3px 0 0 var(--yellow)!important}
+.stat,.panel,.auth-card,.pill{background:#fff!important;border:1px solid #e9ebf0!important;box-shadow:0 4px 14px rgba(25,35,55,.045)!important;color:#20232a!important;border-radius:16px}
+.stat:hover,.panel:hover{transform:none;box-shadow:0 7px 20px rgba(25,35,55,.07)!important;border-color:#e1e4ea!important}
+.stat:before,.panel:before{display:none!important}
+.stat-icon,.person,.avatar{background:#f5f2e6!important;color:#806900!important;border:1px solid #eee7c9!important;box-shadow:none!important}
+.stat-value{color:#20232a!important}.stat-top,.stat-note,.subtitle,.panel-desc{color:#747b88!important}
+.btn{border-radius:10px;box-shadow:none!important;transform:none!important}.btn:hover{filter:brightness(.98)!important}.btn-yellow{background:var(--yellow)!important;color:#202020!important}.btn-ghost{background:#f7f8fa!important;border:1px solid #e6e8ed!important;color:#414956!important}
+.field label{color:#414956!important}.field input,.field select,.field textarea{background:#fff!important;border:1px solid #dfe3e9!important;color:#20232a!important;box-shadow:none!important;border-radius:10px}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--yellow)!important;box-shadow:0 0 0 3px color-mix(in srgb,var(--yellow) 13%,transparent)!important}
+.table th{color:#747b88!important}.table td{color:#303641!important}.list-row:hover{background:#fafbfc!important}.tag{box-shadow:none!important}.tag.yellow{background:#f7f3df!important;color:#806900!important;border-color:#eee7c9!important}
+.auth-hero{background:#f5f6f8!important;color:#20232a!important}.auth-hero p,.auth-benefits{color:#626a77!important}.auth-tabs{background:#f3f4f6!important}.auth-tabs button.active{background:#fff!important;color:#695400!important;box-shadow:0 1px 4px #0000000d}
+.customer-view{background:#f5f6f8!important}.customer-card{box-shadow:0 16px 42px rgba(25,35,55,.12)!important}
+.qr-card{background:#f5f2e6!important;color:#252525!important}.qr-card p{color:#61572c!important}
+.mobile-nav{background:#fff!important;border-top:1px solid #e7e9ee!important;box-shadow:0 -5px 18px rgba(25,35,55,.04)}.mobile-nav button{color:#747b88!important}.mobile-nav button.active{color:#806900!important}
+@media(max-width:720px){.main{padding-top:14px}.topline{margin-bottom:18px}.panel{padding:16px}.stats{gap:9px}.stat{padding:12px}.stat-value{font-size:22px}.mobile-nav{padding-top:8px}}
