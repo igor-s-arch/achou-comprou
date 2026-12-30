@@ -282,3 +282,69 @@ body{background-image:none!important}
 .voltaai-portal-brand{width:min(260px,65vw);display:flex;align-items:center}
 .voltaai-portal-brand img{display:block;width:100%;height:auto;max-height:92px;object-fit:contain;object-position:left center}
 @media(max-width:720px){.voltaai-brand{padding:0 0 22px}.voltaai-full-logo{width:min(100%,290px);max-height:120px}.voltaai-sidebar-brand{min-height:84px}.voltaai-sidebar-brand img{max-width:170px;max-height:78px}.voltaai-portal-brand{width:min(210px,62vw)}.voltaai-portal-brand img{max-height:70px}}
+
+/* Painel do empresário — reprodução da interface aprovada no GitHub */
+.main:has(.dashboard-home){background:#f1f2f5;color:#17191e;min-height:100vh;padding:18px 30px 42px;max-width:none}
+.main:has(.dashboard-home) .topline{min-height:66px;background:#fff;border:1px solid #e8e9ed;border-radius:28px;padding:9px 17px;margin-bottom:22px;box-shadow:0 5px 18px rgba(25,30,45,.07)}
+.main:has(.dashboard-home) .topline-heading{gap:0}
+.main:has(.dashboard-home) .topline-page{display:none}
+.main:has(.dashboard-home) .topline-company{display:flex}
+.main:has(.dashboard-home) .pill{display:none}
+.main:has(.dashboard-home) .topline-company{border:0;box-shadow:none;background:transparent}
+.main:has(.dashboard-home) .topline-company strong{color:#17191e}
+.main:has(.dashboard-home) .topline-company small{color:#727783}
+.main:has(.dashboard-home) .btn-ghost{background:#f4f5f7;border:1px solid #d9dce3;color:#22252c}
+.dashboard-home{max-width:1500px;margin:0 auto}
+.dashboard-title{display:flex;align-items:center;margin:7px 0 15px;padding-left:13px;border-left:6px solid #f3c400;border-radius:4px}
+.dashboard-title h1{font:900 clamp(27px,3vw,38px)/1.05 Manrope;margin:0;color:#15171c;letter-spacing:-1.2px}
+.dashboard-title p{margin:5px 0 0;color:#606570;font-size:14px}
+.dashboard-stats{gap:15px;margin-bottom:17px}
+.dashboard-stats .stat{position:relative;background:#fff;border:1px solid #e4e6eb;border-radius:16px;padding:17px 20px;min-height:105px;box-shadow:0 5px 14px rgba(20,27,42,.07)}
+.dashboard-stats .stat:before{display:none}
+.dashboard-stats .stat-top{justify-content:flex-start;align-items:center;gap:14px;color:#282b32;font-size:14px}
+.dashboard-stats .stat-icon{order:-1;width:38px;height:38px;background:transparent;color:#c59600;font-size:26px}
+.dashboard-stats .stat-value{margin:2px 0 0 52px;font:900 32px Manrope;color:#15171c}
+.dashboard-stats .stat-note{display:none}
+.dashboard-grid{grid-template-columns:1.18fr .9fr;gap:15px}
+.dashboard-grid .panel{background:#fff;border:1px solid #e3e5eb;border-radius:17px;padding:18px 20px;box-shadow:0 5px 15px rgba(20,27,42,.07);color:#17191e}
+.dashboard-grid .panel:before{display:none}
+.dashboard-grid .panel h3{color:#17191e;font:850 17px Manrope}
+.dashboard-grid .panel-desc{color:#68707d;font-size:11px}
+.dashboard-grid .panel-head{margin-bottom:13px}
+.dashboard-panel-title{display:flex;align-items:center;gap:12px;min-width:0}
+.dashboard-line-icon{color:#c59600;font-size:27px;line-height:1}
+.dashboard-grid .btn-ghost{background:#f5f6f8;color:#20232a;border:1px solid #d9dce3;border-radius:11px;padding:9px 13px;font-size:11px;white-space:nowrap}
+.dashboard-qr-content{display:grid;grid-template-columns:minmax(160px,.82fr) minmax(190px,1fr);gap:19px;align-items:center}
+.dashboard-qr-display{justify-self:center;width:min(100%,210px);padding:13px 12px 11px;border:1px solid #d8ae20;border-radius:14px;background:linear-gradient(155deg,#151515 0 68%,#f3c400 68% 100%);box-shadow:0 9px 19px #0002;text-align:center;color:#fff}
+.dashboard-qr-brand{display:grid;justify-items:center;gap:3px;margin-bottom:8px}
+.dashboard-qr-brand img{width:34px;height:34px;object-fit:contain}
+.dashboard-qr-brand strong{font:900 17px Manrope;color:#fff}
+.dashboard-qr-brand small{font-size:7px;color:#f4d24a}
+.dashboard-qr-display .qr-paper{min-width:0;min-height:0;width:max-content;margin:auto;padding:7px;border-radius:7px}
+.dashboard-qr-display .qr-paper canvas,.dashboard-qr-display .qr-paper img{width:116px!important;height:116px!important}
+.dashboard-qr-display>span{display:block;font-size:7px;font-weight:900;letter-spacing:1px;margin-top:8px}
+.dashboard-qr-actions{display:grid;gap:10px;align-content:center}
+.dashboard-qr-actions h3{margin:0;font-size:16px!important}
+.dashboard-qr-actions p{font-size:12px;line-height:1.5;color:#646b76;margin:0 0 4px}
+.dashboard-qr-actions .btn{width:100%;border-radius:11px;padding:12px;font-size:12px}
+.dashboard-qr-actions .btn-yellow,.dashboard-scan-btn{background:linear-gradient(100deg,#f8d33a,#edb900);color:#171717}
+.dashboard-qr-actions .qr-url{font-size:8px;color:#858b96;max-width:100%;margin:0}
+.dashboard-returns{min-height:290px}
+.dashboard-returns .list{padding-top:4px}
+.dashboard-empty{min-height:195px;display:grid;place-content:center;justify-items:center;color:#6e7480;text-align:center}
+.dashboard-empty span{width:90px;height:90px;display:grid;place-items:center;border-radius:50%;background:#fbf8ef;color:#d2a500;font-size:45px}
+.dashboard-empty p{margin:9px 0 0;font-size:13px}
+.dashboard-grid .list-row{border-bottom:1px solid #eceef2}
+.dashboard-grid .person{background:#f4f1e6;color:#ae8700}
+.dashboard-grid .grow strong{color:#20232a}
+.dashboard-grid .grow small{color:#777e89}
+.dashboard-grid .tag{background:#daf5e4;color:#197341}
+.dashboard-grid .tag.yellow{background:#fff3c7;color:#856300}
+.dashboard-register .dashboard-scan-btn{width:min(100%,310px);margin:0 0 10px}
+.dashboard-register .form{gap:9px}
+.dashboard-register .field label{color:#30343c}
+.dashboard-register .field input{background:#fff;color:#20232a;border-color:#cfd3db;border-radius:10px;padding:12px}
+.dashboard-register .form .btn{width:min(100%,310px)}
+.dashboard-grid .empty{color:#737987;border-color:#dfe2e8}
+@media(max-width:1050px){.main:has(.dashboard-home){padding:16px 20px 36px}.dashboard-grid{grid-template-columns:1fr 1fr}.dashboard-qr-content{grid-template-columns:minmax(130px,.8fr) 1fr;gap:12px}}
+@media(max-width:720px){.main:has(.dashboard-home){padding:12px 12px 92px;background:#f1f2f5}.main:has(.dashboard-home) .topline{min-height:58px;padding:7px 11px;border-radius:17px;margin-bottom:16px}.main:has(.dashboard-home) .topline-company{min-width:0;padding:0}.main:has(.dashboard-home) .topline-company img{width:39px;height:39px}.main:has(.dashboard-home) .topline-company strong{font-size:12px}.main:has(.dashboard-home) .topline-company small{font-size:8px}.main:has(.dashboard-home) .top-actions{gap:5px}.main:has(.dashboard-home) #quick-add{padding:9px 10px;font-size:10px}.dashboard-title{margin:4px 0 13px;padding-left:10px}.dashboard-title h1{font-size:27px}.dashboard-title p{font-size:11px}.dashboard-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-bottom:11px}.dashboard-stats .stat{min-height:88px;padding:11px;border-radius:13px}.dashboard-stats .stat-top{font-size:10px;gap:7px}.dashboard-stats .stat-icon{width:27px;height:27px;font-size:20px}.dashboard-stats .stat-value{font-size:25px;margin:1px 0 0 34px}.dashboard-grid{grid-template-columns:1fr;gap:11px}.dashboard-grid .panel{padding:14px;border-radius:14px}.dashboard-grid .panel h3{font-size:14px}.dashboard-grid .panel-desc{font-size:10px}.dashboard-qr-content{grid-template-columns:minmax(110px,.75fr) minmax(0,1fr);gap:10px}.dashboard-qr-display{width:100%;max-width:165px;padding:9px 7px}.dashboard-qr-brand img{width:27px;height:27px}.dashboard-qr-brand strong{font-size:14px}.dashboard-qr-display .qr-paper canvas,.dashboard-qr-display .qr-paper img{width:88px!important;height:88px!important}.dashboard-qr-actions h3{font-size:13px!important}.dashboard-qr-actions p{font-size:10px}.dashboard-qr-actions .btn{padding:10px 7px;font-size:10px}.dashboard-returns{min-height:220px}.dashboard-empty{min-height:130px}.dashboard-empty span{width:66px;height:66px;font-size:34px}.dashboard-grid .btn-ghost{font-size:9px;padding:8px}.dashboard-register .dashboard-scan-btn,.dashboard-register .form .btn{width:100%}.dashboard-grid .list-row{gap:8px}.dashboard-grid .person{width:32px;height:32px;min-width:32px}.dashboard-grid .grow strong{font-size:11px}.dashboard-grid .grow small{font-size:9px}.dashboard-grid .tag{font-size:8px;padding:4px 6px}}
