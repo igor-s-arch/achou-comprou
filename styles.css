@@ -121,3 +121,5 @@ body{background-image:radial-gradient(ellipse at 82% -10%,var(--surface-glow),tr
 .wallet-history{margin-top:15px}.wallet-history>strong{font:800 11px Manrope}.wallet-history>div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #0002;font-size:10px}.wallet-history>p{font-size:10px;opacity:.65}
 .qr-reader{margin-top:14px;max-width:430px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;color:#111}.qr-reader video{border-radius:12px}
 @media(max-width:760px){.customer-portal{padding:18px 14px}.portal-welcome{margin:38px auto 24px}.portal-login-wrap{grid-template-columns:1fr}.portal-login{padding:23px}.portal-footer{margin-top:35px}.wallet-card{padding:17px}.wallet-qr-area{grid-template-columns:1fr auto}.wallet-qr{min-width:100px;min-height:100px}.wallet-stamps{gap:5px}}
+
+.portal-signin-link{font-size:11px;color:#aab5c7;text-align:center}.portal-signin-link a{color:#f0ce60;font-weight:900;text-decoration:none;margin-left:4px}.portal-signin-link a:hover{text-decoration:underline}
