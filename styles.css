@@ -227,3 +227,43 @@ body{background-image:none!important}
 @media(max-width:900px){.auth-wrap{grid-template-columns:1fr .9fr}.auth-hero{padding:45px 28px}.auth-hero>.brand,.auth-hero>.eyebrow,.auth-hero>h1,.auth-hero>p,.auth-hero>.auth-benefits{max-width:68%}.auth-woman{width:58%;height:65%}.auth-category-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:720px){.auth-wrap{display:flex;flex-direction:column;min-height:0}.auth-hero{min-height:590px;padding:30px 20px 245px}.auth-hero>.brand,.auth-hero>.eyebrow,.auth-hero>h1,.auth-hero>p,.auth-hero>.auth-benefits{max-width:100%}.auth-hero h1{font-size:38px;max-width:460px}.auth-hero p{font-size:13px;max-width:440px}.auth-benefits{font-size:11px;gap:8px;margin-top:16px}.auth-woman{width:min(78%,390px);height:265px;right:0;bottom:0;object-fit:contain;object-position:bottom right}.auth-box{padding:24px 16px 28px}.auth-card{padding:23px;width:min(440px,100%)}.auth-categories{padding:25px 13px 20px}.auth-category-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.auth-category-grid>div{min-height:72px}.auth-category-grid span{font-size:9px}.auth-categories-foot{font-size:9px;line-height:1.8;border-radius:14px;padding:9px}.auth-categories-foot i{margin:0 4px}}
 @media(max-width:380px){.auth-hero{min-height:615px;padding-left:16px;padding-right:16px}.auth-hero h1{font-size:34px}.auth-woman{width:86%}.auth-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Entrada do cliente via QR Code: escolha clara entre entrar e criar */
+.customer-entry{min-height:100svh;background:radial-gradient(circle at 50% 0,#f9edc5 0,#f5f6f8 43%,#edf0f4 100%);color:#20232a;padding:28px 18px 36px;display:grid;place-items:center}
+.customer-entry-shell{width:min(100%,560px);margin:auto;background:#fff;border:1px solid #e8e9ec;border-radius:28px;padding:30px;box-shadow:0 24px 70px #17203318}
+.customer-entry-brand{display:flex;align-items:center;gap:12px;padding-bottom:24px;border-bottom:1px solid #eceef1}
+.customer-entry-brand img{width:48px;height:48px;object-fit:contain;border-radius:14px;box-shadow:0 6px 18px #d6b23b30}
+.customer-entry-brand strong{display:block;font:900 23px Manrope;color:#17191e;letter-spacing:-.8px}
+.customer-entry-brand small{display:block;margin-top:3px;font-size:9px;letter-spacing:1.4px;font-weight:800;color:#9a7a20}
+.customer-entry-intro{text-align:center;padding:34px 5px 25px}
+.customer-entry-intro>span{font-size:10px;letter-spacing:1.8px;font-weight:900;color:#a78319}
+.customer-entry-intro h1{font:850 clamp(27px,6vw,36px) Manrope;letter-spacing:-1.3px;color:#191b20;margin:10px 0}
+.customer-entry-intro h1 em{font-style:normal;color:#c29a20}
+.customer-entry-intro p{font-size:13px;line-height:1.65;color:#747984;margin:0 auto;max-width:390px}
+.customer-entry-options{display:grid;gap:13px}
+.customer-entry-option{width:100%;display:flex;align-items:center;gap:15px;text-align:left;padding:19px;border:1px solid #e3e5e9;border-radius:18px;background:linear-gradient(145deg,#fff,#f8f9fb);color:#20232a;box-shadow:0 8px 20px #1720330b;transition:transform .18s,border-color .18s}
+.customer-entry-option:hover{transform:translateY(-2px);border-color:#d7b64c}
+.customer-entry-option.create{background:linear-gradient(135deg,#fffdf5,#fff9e6);border-color:#eadba9}
+.entry-option-icon{width:48px;height:48px;flex:0 0 48px;border-radius:15px;display:grid;place-items:center;background:#f3edda;color:#a78319;font-size:25px;font-weight:900}
+.customer-entry-option.create .entry-option-icon{background:#f7e8ad;color:#6f5410}
+.entry-option-copy{flex:1;min-width:0}
+.entry-option-copy strong{display:block;font:850 16px Manrope;color:#20232a}
+.entry-option-copy small{display:block;margin-top:5px;font-size:11px;line-height:1.5;color:#777e89}
+.customer-entry-option>b{font-size:23px;color:#b38b1b}
+.customer-entry-foot{text-align:center;margin-top:25px;color:#858b95;font-size:11px}
+.customer-entry-foot span{color:#c49d28;margin-right:5px}
+.customer-entry-back{border:0;background:transparent;color:#7a6a3e;font-size:12px;font-weight:800;padding:18px 0 0}
+.customer-entry-intro.compact{padding:24px 5px 22px}
+.customer-entry-form{display:grid;gap:15px}
+.customer-entry-form>label{display:grid;gap:7px;font-size:12px;font-weight:800;color:#454a53}
+.customer-entry-form input:not([type=checkbox]){width:100%;border:1px solid #dfe2e7;border-radius:13px;background:#fafbfc;padding:15px;color:#20232a;outline:none;min-height:49px}
+.customer-entry-form input:focus{border-color:#d3ad39;box-shadow:0 0 0 3px #e8c94b26}
+.customer-entry-submit{border:0;border-radius:14px;padding:16px 18px;background:linear-gradient(110deg,#ffe47a,#dcae22);color:#171717;font-weight:900;box-shadow:0 10px 24px #dcae222c;display:flex;justify-content:space-between;align-items:center}
+.customer-entry-form>small{font-size:10px;line-height:1.5;color:#8a909a;text-align:center}
+.customer-entry-consents{display:grid;gap:10px;padding:4px 0}
+.customer-entry-consents label{display:flex;gap:8px;align-items:flex-start;font-size:10px;line-height:1.5;color:#737a84}
+.customer-entry-consents input{accent-color:#c49a20;margin:1px 0 0}
+.customer-entry-success{margin-top:15px;padding:15px;border:1px solid #b9e5cc;border-radius:14px;background:#f0fbf4;color:#21663e}
+.customer-entry-success strong{font-size:14px}.customer-entry-success p{font-size:11px;margin:5px 0 0}
+@media(max-width:600px){.customer-entry{padding:14px 12px 24px;align-items:start}.customer-entry-shell{padding:22px 18px;border-radius:23px;margin:auto 0}.customer-entry-brand{padding-bottom:18px}.customer-entry-brand img{width:42px;height:42px}.customer-entry-brand strong{font-size:21px}.customer-entry-intro{padding:28px 2px 21px}.customer-entry-option{padding:15px 13px;gap:11px}.entry-option-icon{width:42px;height:42px;flex-basis:42px}.entry-option-copy strong{font-size:14px}.entry-option-copy small{font-size:10px}.customer-entry-foot{margin-top:20px}.customer-entry-intro.compact{padding:20px 2px}.customer-entry-form input:not([type=checkbox]){min-height:48px}}
+@media(max-width:360px){.customer-entry-shell{padding:19px 14px}.customer-entry-option{gap:9px}.entry-option-copy small{font-size:9px}}
