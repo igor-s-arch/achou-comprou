@@ -1,4 +1,4 @@
-const CACHE='voltaai-shell-v29';
+const CACHE='voltaai-shell-v30';
 const FILES=['./','./index.html','./styles.css?v=16','./manifest.webmanifest','./cliente.webmanifest','./assets/voltaai-mark.svg','./assets/voltaai-logo-transparente.svg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))));self.clients.claim()});
