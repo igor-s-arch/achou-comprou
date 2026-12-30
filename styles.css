@@ -273,3 +273,12 @@ body{background-image:none!important}
 .qr-card .qr-paper{margin:14px auto;background:#fff;padding:12px;border-radius:14px;width:max-content;max-width:100%}
 .qr-card .qr-paper img,.qr-card .qr-paper canvas{display:block;max-width:100%;height:auto}
 @media(max-width:720px){.qr-card{padding:15px}.qr-card .qr-paper{padding:9px}}
+
+/* Logotipo oficial completo aplicado nas áreas de marca do Volta Aí */
+.voltaai-brand{padding:0 0 30px;display:flex;align-items:center}
+.voltaai-full-logo{display:block;width:min(100%,330px);height:auto;max-height:150px;object-fit:contain;object-position:left center}
+.voltaai-sidebar-brand{padding:8px 8px 30px;min-height:112px;display:flex;align-items:center}
+.voltaai-sidebar-brand img{display:block;width:100%;max-width:205px;height:auto;max-height:105px;object-fit:contain;border:0;border-radius:0;box-shadow:none}
+.voltaai-portal-brand{width:min(260px,65vw);display:flex;align-items:center}
+.voltaai-portal-brand img{display:block;width:100%;height:auto;max-height:92px;object-fit:contain;object-position:left center}
+@media(max-width:720px){.voltaai-brand{padding:0 0 22px}.voltaai-full-logo{width:min(100%,290px);max-height:120px}.voltaai-sidebar-brand{min-height:84px}.voltaai-sidebar-brand img{max-width:170px;max-height:78px}.voltaai-portal-brand{width:min(210px,62vw)}.voltaai-portal-brand img{max-height:70px}}
