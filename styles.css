@@ -141,3 +141,14 @@ body{background-image:radial-gradient(ellipse at 82% -10%,var(--surface-glow),tr
 .wallet-company>div:nth-child(2){min-width:0}
 .wallet-company strong{font-size:15px;line-height:1.25}
 @media(max-width:760px){.wallet-company{gap:11px;min-height:70px}.wallet-logo{width:68px;height:68px;min-width:68px;border-radius:17px;padding:4px}.wallet-logo img{border-radius:12px}.wallet-logo b{font-size:28px}.wallet-company strong{font-size:13px}}
+
+
+/* Assinatura Volta Aí no rodapé de cada cartão digital */
+.wallet-powered{position:relative;display:flex;align-items:center;gap:9px;margin-top:16px;padding:11px 2px 0;border-top:1px solid currentColor;opacity:.88}
+.wallet-powered-mark{width:31px;height:31px;min-width:31px;border-radius:10px;overflow:hidden;display:grid;place-items:center;background:#f6c900;box-shadow:0 4px 11px #0002,inset 0 1px 0 #fff8}
+.wallet-powered-mark img{width:100%;height:100%;object-fit:cover}
+.wallet-powered>span:nth-child(2){display:grid;gap:2px}
+.wallet-powered strong{font:900 12px Manrope;letter-spacing:-.2px}
+.wallet-powered small{font-size:7px;font-weight:900;letter-spacing:1.15px;opacity:.72}
+.wallet-powered i{margin-left:auto;font-style:normal;font-size:7px;font-weight:900;letter-spacing:1px;opacity:.58;text-align:right}
+@media(max-width:760px){.wallet-powered{margin-top:13px}.wallet-powered-mark{width:29px;height:29px;min-width:29px}.wallet-powered i{font-size:6px;letter-spacing:.7px}}
