@@ -22,3 +22,8 @@
 .customer-card .public-brand-head{margin-bottom:12px}
 .customer-card .public-brand-head strong{font:900 16px Manrope}
 @media(max-width:720px){.brand-preview{min-height:240px}.brand-colors{gap:8px}}
+
+.brand-preview.style-modern,.public-brand-card.style-modern,.customer-card.style-modern{background-image:linear-gradient(135deg,transparent 0 68%,rgba(255,255,255,.16) 68% 70%,transparent 70%),radial-gradient(circle at 100% 0,rgba(255,255,255,.22),transparent 38%)}
+.brand-preview.style-elegant,.public-brand-card.style-elegant,.customer-card.style-elegant{border:2px solid color-mix(in srgb,var(--brand-secondary) 30%,transparent);box-shadow:inset 0 0 0 5px color-mix(in srgb,var(--brand-secondary) 8%,transparent),0 18px 42px #0005}
+.brand-preview.style-elegant .brand-preview-logo,.public-brand-card.style-elegant .public-brand-head img,.customer-card.style-elegant .public-brand-head img{border-radius:50%}
+.brand-preview.style-modern .preview-stamps i,.public-brand-card.style-modern .point,.customer-card.style-modern .point{border-radius:10px}
