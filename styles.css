@@ -549,3 +549,93 @@ body{background-image:none!important}
  .auth-reference-heading h2{font-size:16px}
  .auth-reference-form .field input{height:32px}
 }
+
+/* Redesign Volta Aí — identidade oficial, ícones vetoriais e layout responsivo */
+.ui-icon{width:20px;height:20px;display:block;flex:0 0 auto}
+.nav .ico{width:38px;height:38px;display:grid;place-items:center;border-radius:11px;background:#ffffff0d;color:inherit}
+.nav button.active .ico{background:#14141414}
+.nav .ui-icon{width:20px;height:20px}
+.mobile-nav .ui-icon{width:21px;height:21px}
+.mobile-nav b{display:grid;place-items:center;margin-bottom:3px}
+.stat-icon .ui-icon{width:25px;height:25px}
+.dashboard-qr-brand{width:100%;display:flex;justify-content:center;align-items:center;padding:8px 10px 12px}
+.dashboard-qr-brand img{display:block;width:min(100%,225px);height:70px;object-fit:contain;background:transparent}
+.dashboard-qr-display .qr-paper{margin:4px auto 10px}
+.dashboard-qr-display>span{font-size:10px;letter-spacing:.9px;font-weight:850}
+.dashboard-panel-title .dashboard-line-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#fff6d5;color:#a57e00;font-size:0}
+.dashboard-panel-title .dashboard-line-icon:before{content:"";width:19px;height:19px;border:2px solid currentColor;border-radius:5px;display:block}
+.dashboard-grid .person{display:grid;place-items:center}
+.dashboard-grid .panel{background:#fff}
+.topline-company-logo{overflow:hidden}.topline-company-logo img{width:100%;height:100%;object-fit:cover}
+.top-actions .pill{display:inline-flex;align-items:center;gap:7px}.top-actions .pill .ui-icon{width:14px;height:14px}
+#logout .ui-icon{display:inline-block;width:17px;height:17px;vertical-align:middle;margin-right:6px}
+.auth-modern-page{min-height:100svh;padding:24px;background:#f2f3f5;display:grid;place-items:center;overflow:auto}
+.auth-modern-wrap{width:min(1440px,100%);min-height:min(850px,calc(100svh - 48px));display:grid;grid-template-columns:1.08fr .92fr;border:1px solid #e4e5e8;border-radius:25px;overflow:hidden;background:#fff;box-shadow:0 24px 75px #17191e20}
+.auth-modern-hero{position:relative;isolation:isolate;overflow:hidden;min-height:760px;padding:42px 48px;background:radial-gradient(ellipse at 74% 78%,#725800 0,transparent 38%),linear-gradient(145deg,#151515,#050505 75%);color:#fff}
+.auth-modern-hero:after{content:"";position:absolute;z-index:-1;right:-130px;bottom:-200px;width:560px;height:560px;border-radius:50%;border:1px solid #f4c40035;box-shadow:0 0 0 35px #f4c40009,0 0 0 75px #f4c40006}
+.auth-hero-top{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.auth-hero-top .brand{padding:0}.auth-hero-top .voltaai-full-logo{width:220px;height:88px;object-fit:contain}
+.auth-hero-top>span{font-size:10px;letter-spacing:1.8px;font-weight:900;color:#f3cc27}
+.auth-hero-copy{position:relative;z-index:2;margin-top:80px;max-width:520px}
+.auth-hero-copy .auth-kicker{color:#f4c400;font-size:11px;letter-spacing:2px;font-weight:900;margin-bottom:18px}
+.auth-hero-copy h1{max-width:520px;margin:0 0 20px;color:#fff;font:900 clamp(42px,4.5vw,66px)/1.02 Manrope,sans-serif;letter-spacing:-2.8px}
+.auth-hero-copy h1 em{font-style:normal;color:#f4c400}
+.auth-hero-copy p{max-width:420px;color:#c5c6ca;font-size:16px;line-height:1.75}
+.auth-benefits{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.auth-benefits span{padding:11px 14px;border:1px solid #ffffff2b;border-radius:99px;background:#ffffff0a;color:#fff;font-size:12px;font-weight:750}
+.auth-woman{position:absolute;z-index:1;width:min(55%,520px);height:auto;right:-5px;bottom:-8px;max-height:58%;object-fit:contain;object-position:bottom right;filter:drop-shadow(0 18px 30px #0009)}
+.auth-hero-glow{position:absolute;z-index:0;right:14%;bottom:10%;width:260px;height:260px;border-radius:50%;background:#f4c40026;filter:blur(65px)}
+.auth-modern-box{min-height:100%;padding:clamp(32px,5vw,82px);display:flex;align-items:center;justify-content:center;background:#fff}
+.auth-modern-card{width:min(455px,100%);margin:auto}
+.auth-modern-card>.auth-kicker{margin-bottom:14px;color:#a47d00;font-size:10px;font-weight:900;letter-spacing:2px}
+.auth-modern-card h2{margin:0 0 10px;color:#151515;font:900 clamp(30px,3vw,40px)/1.1 Manrope,sans-serif;letter-spacing:-1.5px}
+.auth-modern-card>p{margin:0 0 27px;color:#737780;font-size:14px;line-height:1.6}
+.auth-modern-card .auth-tabs{margin-bottom:23px}
+.auth-modern-form{display:grid;gap:16px}
+.auth-modern-form .field label{display:block;margin-bottom:7px;color:#24262b;font-size:12px;font-weight:850}
+.auth-modern-form .field input{height:55px;border:1px solid #d9dce2;border-radius:11px;background:#fafbfc;padding:0 15px;color:#17191e;font-size:14px}
+.auth-modern-form .field input:focus{border-color:#d4aa00;box-shadow:0 0 0 3px #f4c40025;outline:none}
+.auth-modern-card .auth-submit{height:56px;margin-top:2px;border-radius:11px;background:linear-gradient(100deg,#ffdb39,#efb900);color:#151515;font:900 16px Manrope;box-shadow:0 8px 20px #d5a9002b}
+.auth-modern-card .auth-reference-foot{margin-top:24px;padding-top:18px}
+.auth-mobile-logo{display:none}
+@media(max-width:950px){
+ .auth-modern-page{padding:0;background:#fff}.auth-modern-wrap{min-height:100svh;border:0;border-radius:0;grid-template-columns:1fr;box-shadow:none}
+ .auth-modern-hero{min-height:365px;padding:22px 26px 0}.auth-hero-top .voltaai-full-logo{width:165px;height:66px}
+ .auth-hero-top>span{font-size:8px}.auth-hero-copy{margin-top:34px;max-width:58%}
+ .auth-hero-copy h1{font-size:clamp(32px,6vw,46px);letter-spacing:-1.7px}
+ .auth-hero-copy p{font-size:12px;line-height:1.5;max-width:290px}.auth-benefits{display:none}
+ .auth-woman{width:46%;max-height:75%;right:0;bottom:0}
+ .auth-modern-box{min-height:auto;padding:30px 28px 38px}.auth-modern-card{width:min(520px,100%)}
+ .auth-modern-card h2{font-size:30px}.auth-modern-card>p{font-size:13px;margin-bottom:20px}
+ .auth-modern-form .field input{height:52px}
+}
+@media(max-width:520px){
+ .auth-modern-hero{min-height:315px;padding:17px 19px 0}.auth-hero-top .voltaai-full-logo{width:138px;height:56px}
+ .auth-hero-top>span{font-size:7px;letter-spacing:1px}.auth-hero-copy{margin-top:28px;max-width:61%}
+ .auth-hero-copy h1{font-size:clamp(27px,8vw,35px);letter-spacing:-1.2px}
+ .auth-hero-copy p{font-size:10px;max-width:220px}.auth-woman{width:48%;right:-4%;bottom:0}
+ .auth-modern-box{padding:25px 20px 32px}.auth-modern-card h2{font-size:27px}
+ .auth-modern-form{gap:13px}.auth-modern-form .field input{height:49px;font-size:13px}
+ .auth-modern-card .auth-submit{height:51px;font-size:15px}.auth-modern-card .auth-reference-foot{font-size:7px}
+}
+@media(max-width:720px){
+ .sidebar{display:none}.main{margin:0;padding:14px 13px 92px;min-height:100svh}
+ .main .topline{min-height:62px;border-radius:14px;padding:7px 11px;margin-bottom:13px}
+ .mobile-head{display:none}.main .topline-company-logo{width:42px;height:42px;background:transparent;border:0}
+ .main .topline-company strong{font-size:12px}.main .topline-company small{font-size:8px}
+ .main .topline-page{display:none}.main .top-actions .pill{display:none}
+ .main #quick-add{padding:9px 11px;font-size:11px}
+ .dashboard-title h1{font-size:27px}.dashboard-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .dashboard-stats .stat{min-height:90px;padding:12px;border-radius:14px}
+ .dashboard-stats .stat-top{font-size:10px}.dashboard-stats .stat-value{font-size:25px}
+ .dashboard-grid{grid-template-columns:1fr;gap:11px}.dashboard-grid .panel{padding:14px;border-radius:15px}
+ .dashboard-qr-content{grid-template-columns:minmax(125px,.8fr) minmax(0,1fr);gap:10px}
+ .dashboard-qr-display{width:100%;max-width:180px;min-height:190px;padding:10px 8px}
+ .dashboard-qr-brand img{height:45px;width:100%}
+ .dashboard-qr-display .qr-paper canvas,.dashboard-qr-display .qr-paper img{width:94px!important;height:94px!important}
+ .dashboard-qr-actions{padding-left:6px;gap:8px}.dashboard-qr-actions h3{font-size:13px!important}
+ .dashboard-qr-actions p{font-size:10px}.dashboard-qr-actions .btn{min-height:38px;padding:8px 7px;font-size:10px}
+ .mobile-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;z-index:50;left:0;right:0;bottom:0;padding:8px 5px calc(8px + env(safe-area-inset-bottom));background:#101114;border-top:1px solid #292a2e;box-shadow:0 -8px 24px #0001}
+ .mobile-nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#c8c9cc;font-size:9px}
+ .mobile-nav button.active{color:#f4c400}.mobile-nav b{margin:0}.mobile-nav .ui-icon{width:19px;height:19px}
+}
