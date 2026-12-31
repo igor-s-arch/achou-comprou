@@ -13,9 +13,52 @@ function applyCompanyTheme(primary,secondary){const p=primary||'#d6a900',st=docu
 function logo(){return '<div class="brand voltaai-brand"><img class="voltaai-full-logo" src="./assets/voltaai-logo-transparente.svg" alt="Volta Aí — Fidelidade que faz você voltar"></div>'}
 function sidebarLogo(){return '<div class="sidebar-brand voltaai-sidebar-brand"><img src="./assets/voltaai-logo-transparente.svg" alt="Volta Aí — Fidelidade que faz você voltar"></div>'}
 function companyHeaderLogo(){const c=state.company||{};return `<div class="topline-company"><div class="topline-company-logo">${c.logo_url?`<img src="${esc(c.logo_url)}" alt="Logo de ${esc(c.name||'empresa')}">`:`<b>${esc((c.name||'E').slice(0,1).toUpperCase())}</b>`}</div><div><strong>${esc(c.name||'Minha empresa')}</strong><small>PAINEL DO ESTABELECIMENTO</small></div></div>`}
-function authView(mode='login'){root.innerHTML=`<main class="auth-page"><div class="auth-wrap"><section class="auth-hero"><div class="auth-hero-top">${logo()}<span>FIDELIDADE QUE FAZ VOCÊ VOLTAR</span></div><div class="auth-hero-copy"><span class="auth-kicker">SEU NEGÓCIO MAIS PERTO DO CLIENTE</span><h1>Faça cada visita<br><em>valer a pena.</em></h1><p>Crie experiências, recompense a fidelidade e traga seus clientes de volta.</p><div class="auth-benefits"><span>✓ Cartões digitais</span><span>✓ QR Code exclusivo</span><span>✓ Retornos inteligentes</span></div></div><img class="auth-woman" src="./assets/voltaai-woman.svg" alt="Personagem Volta Aí segurando um celular"><div class="auth-hero-glow"></div></section><section class="auth-box"><div class="auth-card"><div class="auth-mobile-brand">${logo()}</div><div class="auth-kicker">ÁREA DO EMPRESÁRIO</div><h2>${mode==='login'?'Bem-vindo de volta!':'Vamos começar?'}</h2><p>${mode==='login'?'Entre para cuidar da fidelidade do seu negócio.':'Cadastre-se e crie seu programa de fidelidade.'}</p><div class="auth-tabs"><button class="${mode==='login'?'active':''}" data-mode="login">Entrar</button><button class="${mode==='signup'?'active':''}" data-mode="signup">Criar conta</button></div><form id="auth-form" class="form">${mode==='signup'?'<div class="field"><label>Nome do responsável</label><input name="name" required autocomplete="name" placeholder="Digite seu nome completo"></div>':''}<div class="field"><label>E-mail</label><input name="email" type="email" required autocomplete="email" placeholder="voce@empresa.com"></div><div class="field"><label>Senha</label><input name="password" type="password" minlength="6" required autocomplete="${mode==='login'?'current-password':'new-password'}" placeholder="Digite sua senha"></div><button class="btn btn-yellow auth-submit" type="submit">${mode==='login'?'Entrar no painel':'Criar minha conta'} <span>→</span></button><div class="subtitle center" id="auth-note">Seus dados ficam protegidos.</div></form><div class="auth-foot">VOLTA AÍ · FIDELIDADE QUE FAZ VOCÊ VOLTAR</div></div></section></div></main>`;
-root.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>authView(b.dataset.mode));
-$('#auth-form').onsubmit=async e=>{e.preventDefault();if(!supabase)return toast('Conexão com o banco não configurada.');const fd=new FormData(e.currentTarget);const email=fd.get('email'),password=fd.get('password');let r;if(mode==='login')r=await supabase.auth.signInWithPassword({email,password});else r=await supabase.auth.signUp({email,password,options:{data:{name:fd.get('name')}}});if(r.error)return toast(r.error.message);state.user=r.data.user;if(r.data.session)await boot();else toast('Confira seu e-mail para confirmar o cadastro.');};
+function authView(mode='login'){
+ const signup=mode==='signup';
+ root.innerHTML=`<main class="auth-page auth-reference-page">
+  <section class="auth-card auth-reference-card" aria-label="Acesso do empresário">
+   <div class="auth-reference-brand"><img src="./assets/voltaai-logo-transparente.svg" alt="Volta Aí"></div>
+   <div class="auth-reference-heading"><h2>${signup?'Crie sua conta':'Área do empresário'}</h2><p>${signup?'Comece a fidelizar seus clientes.':'Acesse sua conta e gerencie seu negócio.'}</p></div>
+   <div class="auth-tabs" role="tablist" aria-label="Acesso">
+    <button type="button" class="${!signup?'active':''}" data-mode="login">Entrar</button>
+    <button type="button" class="${signup?'active':''}" data-mode="signup">Criar conta</button>
+   </div>
+   <form id="auth-form" class="form auth-reference-form">
+    ${signup?'<div class="field"><label>Nome completo</label><input name="name" required autocomplete="name" placeholder="Digite seu nome completo"></div>':''}
+    <div class="field"><label>E-mail</label><input name="email" type="email" required autocomplete="email" placeholder="Seu e-mail"></div>
+    <div class="field"><label>Senha</label><input name="password" type="password" minlength="6" required autocomplete="${signup?'new-password':'current-password'}" placeholder="Sua senha"></div>
+    ${signup?'':'<div class="auth-forgot-row"><button type="button" id="forgot-password">Esqueci minha senha</button></div>'}
+    <button class="btn btn-yellow auth-submit" type="submit">${signup?'Criar minha conta':'Entrar no Volta Aí'} <span>→</span></button>
+    <div class="subtitle center" id="auth-note">${signup?'Seus dados ficam protegidos.':'Entre para acompanhar a fidelidade do seu negócio.'}</div>
+   </form>
+   <div class="auth-reference-foot">VOLTA AÍ · FIDELIDADE QUE FAZ VOCÊ VOLTAR</div>
+  </section>
+ </main>`;
+ root.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>authView(b.dataset.mode));
+ $('#forgot-password')?.addEventListener('click',async()=>{
+  const email=$('#auth-form')?.elements.email?.value?.trim();
+  if(!email){toast('Digite seu e-mail para receber o link de recuperação.');$('#auth-form')?.elements.email?.focus();return}
+  if(!supabase)return toast('Conexão com o banco não configurada.');
+  const {error}=await supabase.auth.resetPasswordForEmail(email,{redirectTo:window.location.origin+window.location.pathname});
+  if(error)return toast(error.message);
+  toast('Enviamos um link de recuperação para seu e-mail.');
+ });
+ $('#auth-form').onsubmit=async e=>{
+  e.preventDefault();
+  if(!supabase)return toast('Conexão com o banco não configurada.');
+  const form=e.currentTarget,fd=new FormData(form),email=String(fd.get('email')||'').trim(),password=String(fd.get('password')||'');
+  const btn=form.querySelector('button[type="submit"]');btn.disabled=true;btn.textContent=signup?'Criando sua conta...':'Entrando...';
+  let r;
+  try{
+   if(signup)r=await supabase.auth.signUp({email,password,options:{data:{name:fd.get('name')}}});
+   else r=await supabase.auth.signInWithPassword({email,password});
+  }catch(err){btn.disabled=false;btn.innerHTML=signup?'Criar minha conta <span>→</span>':'Entrar no Volta Aí <span>→</span>';return toast(err.message||'Não foi possível concluir o acesso.')}
+  btn.disabled=false;btn.innerHTML=signup?'Criar minha conta <span>→</span>':'Entrar no Volta Aí <span>→</span>';
+  if(r.error)return toast(r.error.message);
+  state.user=r.data.user;
+  if(r.data.session)await boot();
+  else toast('Confira seu e-mail para confirmar o cadastro.');
+ };
 }
 function shell(){const items=[['home','⌂','Visão geral'],['customers','♙','Clientes'],['loyalty','▦','Fidelidade'],['reminders','◷','Retornos'],['reports','▤','Relatórios'],['settings','⚙','Configurações']];root.innerHTML=`<div class="shell"><aside class="sidebar">${sidebarLogo()}<nav class="nav">${items.map(([id,ic,n])=>`<button data-section="${id}" class="${state.section===id?'active':''}"><span class="ico">${ic}</span>${n}</button>`).join('')}</nav><div class="side-bottom"><div class="side-profile"><div class="avatar side-company-mark">${esc((state.company?.name||'V').slice(0,1).toUpperCase())}</div><div class="grow"><strong>${esc(state.company?.name||'Minha empresa')}</strong><small>Plano inicial</small></div></div><button class="btn btn-ghost" id="logout" style="width:100%">↪ Sair da conta</button></div></aside><main class="main"><div class="mobile-head">${logo()}<button class="btn btn-ghost" id="logout-m">Sair</button></div><header class="topline"><div class="topline-heading">${companyHeaderLogo()}<div class="topline-page"><div class="eyebrow">Painel do estabelecimento</div><h1 class="page-title" id="page-title">Visão geral</h1><div class="subtitle" id="page-subtitle">Acompanhe a fidelidade e faça seus clientes voltarem.</div></div></div><div class="top-actions"><span class="pill">● Sistema ativo</span><button class="btn btn-yellow" id="quick-add">＋ Novo cliente</button></div></header><div id="page"></div></main><nav class="mobile-nav">${items.slice(0,5).map(([id,ic,n])=>`<button data-section="${id}" class="${state.section===id?'active':''}"><b>${ic}</b>${n}</button>`).join('')}</nav></div>`;
 root.querySelectorAll('[data-section]').forEach(b=>b.onclick=()=>{state.section=b.dataset.section;renderSection()});$('#logout').onclick=$('#logout-m').onclick=logout;$('#quick-add').onclick=()=>{state.section='customers';renderSection(true)};
